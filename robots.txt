@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikesaintlouis.github.io/mike-saint-louis-narrativa/sitemap.xml
